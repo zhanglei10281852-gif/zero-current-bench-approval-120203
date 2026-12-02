@@ -1,0 +1,148 @@
+{
+  "rigs": {
+    "L": {
+      "range": [
+        0,
+        20
+      ]
+    },
+    "H": {
+      "range": [
+        0,
+        40
+      ]
+    }
+  },
+  "states": {
+    "idle": 4,
+    "light": 10,
+    "combo": 14
+  },
+  "loads": {
+    "display": {
+      "max": 13,
+      "modes": [
+        "light"
+      ]
+    },
+    "show": {
+      "max": 14,
+      "modes": [
+        "light",
+        "combo"
+      ]
+    }
+  },
+  "reads": [
+    [
+      "L",
+      "idle",
+      [
+        4,
+        5
+      ],
+      "z1",
+      1
+    ],
+    [
+      "L",
+      "light",
+      [
+        10,
+        12
+      ],
+      "z1",
+      3
+    ],
+    [
+      "L",
+      "combo",
+      [
+        12,
+        15
+      ],
+      "z2",
+      5
+    ],
+    [
+      "H",
+      "combo",
+      [
+        12,
+        13
+      ],
+      "z3",
+      8
+    ]
+  ],
+  "zeros": {
+    "z1": {
+      "band": [
+        -1,
+        1
+      ],
+      "boot": 1
+    },
+    "z2": {
+      "band": [
+        -2,
+        2
+      ],
+      "boot": 2
+    },
+    "z3": {
+      "band": [
+        0,
+        0
+      ],
+      "boot": 1
+    }
+  },
+  "events": [
+    [
+      "adopted",
+      "L",
+      "light",
+      3
+    ],
+    [
+      "setupAck",
+      "L",
+      "combo",
+      4
+    ],
+    [
+      "reserve",
+      "display",
+      "slot",
+      5
+    ],
+    [
+      "take",
+      "display",
+      "low",
+      5
+    ],
+    [
+      "ask",
+      "show",
+      "slot",
+      6
+    ],
+    [
+      "return",
+      "display",
+      "slot",
+      7
+    ],
+    [
+      "adopted",
+      "H",
+      "combo",
+      8
+    ]
+  ],
+  "slot": {
+    "capacity": 1
+  }
+}
