@@ -1,0 +1,61 @@
+{
+  "source": "meter",
+  "role": "参考线仪表与短时试测台",
+  "wire": "object",
+  "commands": [
+    "calibrate",
+    "test-isolated"
+  ],
+  "reports": {
+    "curve-s": {
+      "minute": 7,
+      "kind": "curve",
+      "payload": {
+        "tag": "S",
+        "wire": "wire-21",
+        "mode": "combo",
+        "values": [
+          14,
+          16
+        ],
+        "reference": "shared-Z"
+      }
+    },
+    "run": {
+      "minute": 14,
+      "kind": "referenceMeasured",
+      "payload": {
+        "offset": 2,
+        "wire": "wire-21",
+        "span": [
+          8,
+          14
+        ]
+      },
+      "verb": "calibrate",
+      "subject": "wire-21"
+    },
+    "iso-h": {
+      "minute": 18,
+      "kind": "absoluteMeasured",
+      "payload": {
+        "tag": "H",
+        "modes": {
+          "light": 8,
+          "combo": 13
+        },
+        "wire": "isolated"
+      },
+      "verb": "test-isolated",
+      "subject": "H"
+    },
+    "wire-off": {
+      "minute": 25,
+      "kind": "referenceDisconnected",
+      "payload": {
+        "previous": "wire-21",
+        "current": "wire-22"
+      }
+    }
+  }
+}

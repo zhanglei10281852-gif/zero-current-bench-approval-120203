@@ -1,0 +1,16 @@
+{
+  "consumer": "安装台验收簿",
+  "readback": [
+    "ticket",
+    "tag",
+    "mode",
+    "wireRevision"
+  ],
+  "prior": {
+    "ticket": "old-S",
+    "tag": "S",
+    "mode": "light",
+    "wireRevision": "wire-21"
+  },
+  "contract": "旧编号按发出时的参考回查。安装端需明确知道旧编号当前可用于何种接线和档位，不使用事后曲线覆盖旧签收。"
+}

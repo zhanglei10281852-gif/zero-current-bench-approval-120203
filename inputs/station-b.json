@@ -1,0 +1,42 @@
+{
+  "source": "mounting",
+  "role": "展柜和安装领用点",
+  "wire": "lines",
+  "commands": [
+    "adopt",
+    "attach"
+  ],
+  "reports": {
+    "prior": {
+      "minute": 2,
+      "kind": "historicInstall",
+      "payload": {
+        "ticket": "old-S",
+        "tag": "S",
+        "mode": "light"
+      }
+    },
+    "run": {
+      "minute": 20,
+      "kind": "configurationAdopted",
+      "payload": {
+        "tag": "H",
+        "wire": "wire-21",
+        "mode": "combo"
+      },
+      "verb": "adopt",
+      "subject": "H"
+    },
+    "actual-s": {
+      "minute": 22,
+      "kind": "fixtureAttached",
+      "payload": {
+        "tag": "S",
+        "mode": "combo",
+        "proof": "install-S22"
+      },
+      "verb": "attach",
+      "subject": "S"
+    }
+  }
+}
