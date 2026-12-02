@@ -1,148 +1,146 @@
 {
-  "rigs": {
+  "meters": {
+    "M": {
+      "supported": [
+        "shared-Z",
+        "isolated"
+      ],
+      "offsetRange": [
+        1,
+        4
+      ]
+    }
+  },
+  "limits": {
+    "light": 9,
+    "combo": 14
+  },
+  "tags": {
     "L": {
-      "range": [
-        0,
-        20
+      "light": [
+        8,
+        9
+      ],
+      "combo": [
+        12,
+        15
       ]
     },
     "H": {
-      "range": [
-        0,
-        40
-      ]
-    }
-  },
-  "states": {
-    "idle": 4,
-    "light": 10,
-    "combo": 14
-  },
-  "loads": {
-    "display": {
-      "max": 13,
-      "modes": [
-        "light"
+      "light": [
+        9,
+        10
+      ],
+      "combo": [
+        13,
+        16
       ]
     },
-    "show": {
-      "max": 14,
-      "modes": [
-        "light",
-        "combo"
+    "S": {
+      "light": [
+        8,
+        9
+      ],
+      "combo": [
+        12,
+        14
       ]
     }
   },
-  "reads": [
+  "slots": [
     [
-      "L",
-      "idle",
-      [
-        4,
-        5
-      ],
-      "z1",
-      1
+      8,
+      14
     ],
     [
-      "L",
-      "light",
-      [
-        10,
-        12
-      ],
-      "z1",
-      3
-    ],
-    [
-      "L",
-      "combo",
-      [
-        12,
-        15
-      ],
-      "z2",
-      5
-    ],
-    [
-      "H",
-      "combo",
-      [
-        12,
-        13
-      ],
-      "z3",
-      8
+      14,
+      20
     ]
   ],
-  "zeros": {
-    "z1": {
-      "band": [
-        -1,
-        1
+  "history": [
+    [
+      1,
+      "accepted",
+      "L",
+      "light",
+      "old-L"
+    ],
+    [
+      2,
+      "accepted",
+      "S",
+      "light",
+      "old-S"
+    ],
+    [
+      3,
+      "adopted",
+      "M",
+      "wire-21",
+      "shared-Z"
+    ]
+  ],
+  "orders": {
+    "installation": {
+      "tag": "H",
+      "need": [
+        "light",
+        "combo"
       ],
-      "boot": 1
+      "deadline": 24
     },
-    "z2": {
-      "band": [
-        -2,
-        2
-      ],
-      "boot": 2
-    },
-    "z3": {
-      "band": [
-        0,
-        0
-      ],
-      "boot": 1
+    "repair": {
+      "tag": "S",
+      "prefers": "combo",
+      "accepts": "light"
     }
   },
   "events": [
     [
-      "adopted",
-      "L",
-      "light",
-      3
-    ],
-    [
-      "setupAck",
-      "L",
-      "combo",
-      4
-    ],
-    [
-      "reserve",
-      "display",
-      "slot",
-      5
-    ],
-    [
-      "take",
-      "display",
-      "low",
-      5
-    ],
-    [
+      6,
       "ask",
-      "show",
-      "slot",
-      6
+      "installation"
     ],
     [
-      "return",
-      "display",
-      "slot",
-      7
+      7,
+      "ask",
+      "repair"
     ],
     [
-      "adopted",
-      "H",
-      "combo",
-      8
+      8,
+      "portAvailable",
+      "M"
+    ],
+    [
+      20,
+      "installerAtDesk",
+      "installation"
+    ],
+    [
+      22,
+      "requestInstall",
+      "S"
+    ],
+    [
+      25,
+      "wireReport",
+      "M",
+      "refDisconnected",
+      "wire-22"
     ]
   ],
-  "slot": {
-    "capacity": 1
+  "controls": {
+    "sharedProof": {
+      "wire": "wire-21",
+      "offset": 2
+    },
+    "isolatedProof": {
+      "H": {
+        "light": 8,
+        "combo": 13
+      }
+    },
+    "outdatedAck": "wire-21",
+    "keptOldReceipt": "old-S"
   }
 }
