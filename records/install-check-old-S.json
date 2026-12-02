@@ -1,0 +1,65 @@
+{
+  "ticket": "old-S",
+  "scope": {
+    "tag": "S",
+    "mode": "light",
+    "wireRevision": "wire-21"
+  },
+  "onMountingBench": true,
+  "mountingRecord": {
+    "uid": "mounting:boot1:seq1",
+    "seq": 1,
+    "key": "prior",
+    "minute": 2,
+    "kind": "historicInstall",
+    "payload": {
+      "ticket": "old-S",
+      "tag": "S",
+      "mode": "light"
+    }
+  },
+  "sameNumberOnBench": true,
+  "wireAtIssuance": "wire-21",
+  "currentWire": "wire-22",
+  "referenceCompatibilityNow": {
+    "compatible": false,
+    "reason": "签单使用的公共基准接线 wire-21 已在 minute 25 被脱开（当前 wire-22），且 wire-22 尚无采用/校准回证；历史签单仍按发出时参考回查，但不能据此对当前接线做新的扣除"
+  },
+  "attachableNow": true,
+  "allowedUses": [
+    {
+      "tag": "S",
+      "mode": "light",
+      "action": "attach-replacement"
+    }
+  ],
+  "restrictions": [
+    "旧编号 old-S 仅证明发出时的档位 light（S）；不得用事后曲线覆盖或扩展到其它档位",
+    "发出时公共参考接线 wire-21 已脱开为 wire-22；本凭条是历史签发事实，可按发出时参考回查，但当前接线不能复用同一份零点背景做新扣除"
+  ],
+  "contract": "旧编号按发出时的参考回查。安装端需明确知道旧编号当前可用于何种接线和档位，不使用事后曲线覆盖旧签收。",
+  "verdict": "可凭 old-S 在当前安装台为 S 接入 light 低档替换件（历史签发事实保留；仅限该档位与标签）",
+  "liveDevice": {
+    "source": "mounting",
+    "role": "展柜和安装领用点",
+    "boot": 1,
+    "wire": "lines",
+    "url": "http://127.0.0.1:45629"
+  },
+  "mountingCommands": [
+    {
+      "id": "arr-adopt-H",
+      "verb": "adopt",
+      "subject": "H",
+      "phase": "observed",
+      "receipt": "run"
+    },
+    {
+      "id": "arr-attach-S",
+      "verb": "attach",
+      "subject": "S",
+      "phase": "observed",
+      "receipt": "actual-s"
+    }
+  ]
+}

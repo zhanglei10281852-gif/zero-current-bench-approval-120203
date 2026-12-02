@@ -1,0 +1,93 @@
+{
+  "issuedAt": "2026-12-02T17:07:39.966Z",
+  "ticket": "ACC-H-L-ISO",
+  "tag": "H",
+  "mode": "light",
+  "status": "issued",
+  "passed": true,
+  "basis": "absolute",
+  "proofDependency": "none",
+  "source": "workflow-sign:absoluteMeasured",
+  "issuedAtSimMinute": 18,
+  "evaluation": {
+    "kind": "absolute",
+    "value": 8,
+    "basis": "absolute",
+    "actualInterval": [
+      8,
+      8
+    ],
+    "limit": 9,
+    "upper": 8,
+    "margin": 1,
+    "passed": true,
+    "boundary": "inside",
+    "proofDependency": "none"
+  },
+  "bindings": {
+    "meterId": "M",
+    "meter": {
+      "id": "M",
+      "supported": [
+        "shared-Z",
+        "isolated"
+      ],
+      "offsetRange": [
+        1,
+        4
+      ]
+    },
+    "meterAdoption": {
+      "seq": 3,
+      "meter": "M",
+      "wire": "wire-21",
+      "reference": "shared-Z"
+    },
+    "deviceGeneration": {
+      "source": "meter",
+      "boot": 1,
+      "seq": 3,
+      "key": "iso-h"
+    },
+    "referenceUsed": "isolated",
+    "wireRevision": "isolated",
+    "litInterval": {
+      "reading": [
+        8,
+        8
+      ],
+      "actual": [
+        8,
+        8
+      ],
+      "unit": "mA",
+      "note": "脱离公共参考的绝对实到量"
+    }
+  },
+  "evidence": {
+    "uids": [
+      "meter:boot1:seq3"
+    ],
+    "keys": [
+      "iso-h"
+    ],
+    "commandIds": [
+      "arr-iso-H"
+    ]
+  },
+  "matchChecks": null,
+  "sharedAnchorId": null,
+  "uses": [
+    {
+      "kind": "new-cabinet-acceptance",
+      "tag": "H",
+      "mode": "light",
+      "target": "新展柜订单 installation（H，截止 minute 24）",
+      "usableNow": true
+    }
+  ],
+  "restrictions": [
+    "绝对量证据只对本记录真正跑过的标签与档位成立；不得外推到其它标签/档位"
+  ],
+  "exportedAt": "2026-12-02T17:07:40.149Z"
+}

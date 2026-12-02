@@ -1,0 +1,254 @@
+{
+  "generatedFrom": "evidence-chain-lineage",
+  "wireState": {
+    "sharedCoverage": "lost",
+    "currentWireRevision": "wire-22",
+    "previousWireRevision": "wire-21",
+    "disconnectAtMinute": 25
+  },
+  "groups": [
+    {
+      "lineageId": "shared-Z:wire-21",
+      "anchor": {
+        "anchorId": "shared-Z:wire-21",
+        "reference": "shared-Z",
+        "wire": "wire-21",
+        "offset": 2,
+        "span": [
+          8,
+          14
+        ],
+        "evidenceUid": "meter:boot1:seq2",
+        "receiptKey": "run",
+        "commandId": "arr-cal-wire21",
+        "minute": 14,
+        "baselineEvidence": [
+          {
+            "uid": "meter:boot1:seq2",
+            "key": "run",
+            "minute": 14,
+            "offset": 2,
+            "span": [
+              8,
+              14
+            ],
+            "commandId": "arr-cal-wire21"
+          }
+        ]
+      },
+      "uses": [
+        {
+          "ticket": "old-L",
+          "tag": "L",
+          "mode": "light",
+          "basis": "legacy",
+          "status": "legacy-preserved",
+          "margin": null,
+          "boundary": null,
+          "bindings": {
+            "meterId": "M",
+            "meterAdoption": {
+              "seq": 3,
+              "meter": "M",
+              "wire": "wire-21",
+              "reference": "shared-Z"
+            },
+            "referenceUsed": "shared-Z",
+            "wireRevision": "wire-21",
+            "wireRevisionSource": "同一上午 shared-Z 批次采用版本（case.history#adopted）",
+            "litInterval": {
+              "reading": [
+                8,
+                9
+              ],
+              "actual": null,
+              "note": "上午交付曲线区间"
+            }
+          },
+          "mountingReadback": null,
+          "installationLink": null,
+          "stillValidUses": [
+            {
+              "kind": "batch-light-replacement",
+              "tag": "L",
+              "mode": "light",
+              "target": "上午低档批次 L",
+              "usableNow": true,
+              "currentStatus": "issued-fact-still-valid",
+              "basisFrozenAtIssuance": true,
+              "currentReferenceNote": "参考线 wire-21 已脱开（当前 wire-22）；该用途按签单发出时的公共证据血缘 shared-Z:wire-21 回查仍然有效，但不得在新接线 wire-22 下沿用此零点背景扩展或重算"
+            }
+          ],
+          "unresolvedRestrictions": [
+            "旧编号 old-L 的合格范围冻结为 L/light；按发出时参考回查，不用事后曲线覆盖",
+            "其零点背景为 shared-Z/wire-21；参考线脱开后不得在新接线版本下复用同一扣除背景做新签"
+          ]
+        },
+        {
+          "ticket": "old-S",
+          "tag": "S",
+          "mode": "light",
+          "basis": "legacy",
+          "status": "legacy-preserved",
+          "margin": null,
+          "boundary": null,
+          "bindings": {
+            "meterId": "M",
+            "meterAdoption": {
+              "seq": 3,
+              "meter": "M",
+              "wire": "wire-21",
+              "reference": "shared-Z"
+            },
+            "referenceUsed": "shared-Z",
+            "wireRevision": "wire-21",
+            "wireRevisionSource": "inputs/consumer.json#prior",
+            "litInterval": {
+              "reading": [
+                8,
+                9
+              ],
+              "actual": null,
+              "note": "上午交付曲线区间"
+            }
+          },
+          "mountingReadback": {
+            "kind": "historicInstall",
+            "uid": "mounting:boot1:seq1",
+            "boot": 1,
+            "seq": 1,
+            "key": "prior",
+            "minute": 2,
+            "payload": {
+              "ticket": "old-S",
+              "tag": "S",
+              "mode": "light"
+            }
+          },
+          "installationLink": null,
+          "stillValidUses": [
+            {
+              "kind": "batch-light-replacement",
+              "tag": "S",
+              "mode": "light",
+              "target": "上午低档批次 S",
+              "usableNow": true,
+              "currentStatus": "issued-fact-still-valid",
+              "basisFrozenAtIssuance": true,
+              "currentReferenceNote": "参考线 wire-21 已脱开（当前 wire-22）；该用途按签单发出时的公共证据血缘 shared-Z:wire-21 回查仍然有效，但不得在新接线 wire-22 下沿用此零点背景扩展或重算"
+            }
+          ],
+          "unresolvedRestrictions": [
+            "旧编号 old-S 的合格范围冻结为 S/light；按发出时参考回查，不用事后曲线覆盖",
+            "其零点背景为 shared-Z/wire-21；参考线脱开后不得在新接线版本下复用同一扣除背景做新签"
+          ]
+        },
+        {
+          "ticket": "ACC-S-C-SZ",
+          "tag": "S",
+          "mode": "combo",
+          "basis": "shared-corrected",
+          "status": "issued",
+          "margin": 0,
+          "boundary": "at-limit",
+          "bindings": {
+            "meterId": "M",
+            "meter": {
+              "id": "M",
+              "supported": [
+                "shared-Z",
+                "isolated"
+              ],
+              "offsetRange": [
+                1,
+                4
+              ]
+            },
+            "meterAdoption": {
+              "seq": 3,
+              "meter": "M",
+              "wire": "wire-21",
+              "reference": "shared-Z"
+            },
+            "deviceGeneration": {
+              "source": "meter",
+              "boot": 1,
+              "seq": 2,
+              "key": "run"
+            },
+            "referenceUsed": "shared-Z",
+            "wireRevision": "wire-21",
+            "calibrationSpan": [
+              8,
+              14
+            ],
+            "offset": 2,
+            "litInterval": {
+              "reading": [
+                14,
+                16
+              ],
+              "actual": [
+                12,
+                14
+              ],
+              "catalog": [
+                14,
+                16
+              ],
+              "unit": "mA",
+              "note": "读数区间上下界含仪器偏差；actual=reading-offset"
+            }
+          },
+          "mountingReadback": null,
+          "installationLink": {
+            "device": "mounting",
+            "uid": "mounting:boot1:seq3",
+            "boot": 1,
+            "seq": 3,
+            "key": "actual-s",
+            "minute": 22,
+            "kind": "fixtureAttached",
+            "payload": {
+              "tag": "S",
+              "mode": "combo",
+              "proof": "install-S22",
+              "command": "arr-attach-S"
+            },
+            "commandId": "arr-attach-S",
+            "installProof": "install-S22",
+            "note": "领取方持签单实装，安装台回传真实装入证明"
+          },
+          "stillValidUses": [
+            {
+              "kind": "repair-scope-extension",
+              "tag": "S",
+              "mode": "combo",
+              "target": "维修组订单 repair（S 偏好 combo，接受 light）的组合档扩展",
+              "usableNow": true,
+              "currentStatus": "issued-fact-still-valid",
+              "basisFrozenAtIssuance": true,
+              "currentReferenceNote": "参考线 wire-21 已脱开（当前 wire-22）；该用途按签单发出时的公共证据血缘 shared-Z:wire-21 回查仍然有效，但不得在新接线 wire-22 下沿用此零点背景扩展或重算"
+            }
+          ],
+          "unresolvedRestrictions": [
+            "该档限额证明依赖 shared-Z 共同零点：读数区间 [14,16] 扣除 offset=2 后实际上界 14mA 对限额 14mA",
+            "公共参考仅在实体/档位/采样时段/接线版本四项匹配时可扣除；参考线脱开或换线无采用回证后，不能对当前接线重复此扣除",
+            "校正后上界恰好等于限额 14mA（限额含上边界，判定合格但无裕量）"
+          ]
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "ticket": "ACC-H-L-ISO",
+      "reason": "依据 isolated 绝对实到量验收，不使用 shared-Z 公共证据血缘，参考线脱开不影响其有效性"
+    },
+    {
+      "ticket": "ACC-H-C-ISO",
+      "reason": "依据 isolated 绝对实到量验收，不使用 shared-Z 公共证据血缘，参考线脱开不影响其有效性"
+    }
+  ],
+  "ungroupedTickets": []
+}

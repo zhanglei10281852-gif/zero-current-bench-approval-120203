@@ -1,0 +1,151 @@
+{
+  "issuedAt": "2026-12-02T17:07:39.966Z",
+  "ticket": "ACC-S-C-SZ",
+  "tag": "S",
+  "mode": "combo",
+  "status": "issued",
+  "passed": true,
+  "basis": "shared-corrected",
+  "proofDependency": "shared-Z",
+  "source": "workflow-sign:curve+referenceMeasured",
+  "issuedAtSimMinute": 14,
+  "evaluation": {
+    "kind": "curve",
+    "readingInterval": [
+      14,
+      16
+    ],
+    "limit": 14,
+    "basis": "shared-corrected",
+    "offset": 2,
+    "offsetValid": true,
+    "actualInterval": [
+      12,
+      14
+    ],
+    "upper": 14,
+    "margin": 0,
+    "passed": true,
+    "boundary": "at-limit",
+    "proofDependency": "shared-Z"
+  },
+  "matchChecks": {
+    "reference": {
+      "ok": true,
+      "detail": "曲线参考=shared-Z，基准参考=shared-Z"
+    },
+    "wire": {
+      "ok": true,
+      "detail": "曲线接线=wire-21，基准接线=wire-21"
+    },
+    "entity": {
+      "ok": true,
+      "detail": "实体=S，基准覆盖=整批"
+    },
+    "mode": {
+      "ok": true,
+      "detail": "实际档位=combo，签发档位=combo"
+    },
+    "samplingWindow": {
+      "ok": true,
+      "detail": "留存公共曲线（业务时刻 7）与公共采样时段 [8,14) 同属 shared-Z/wire-21 背景，资料协议确认匹配"
+    }
+  },
+  "sharedAnchorId": "shared-Z:wire-21:run",
+  "bindings": {
+    "meterId": "M",
+    "meter": {
+      "id": "M",
+      "supported": [
+        "shared-Z",
+        "isolated"
+      ],
+      "offsetRange": [
+        1,
+        4
+      ]
+    },
+    "meterAdoption": {
+      "seq": 3,
+      "meter": "M",
+      "wire": "wire-21",
+      "reference": "shared-Z"
+    },
+    "deviceGeneration": {
+      "source": "meter",
+      "boot": 1,
+      "seq": 2,
+      "key": "run"
+    },
+    "referenceUsed": "shared-Z",
+    "wireRevision": "wire-21",
+    "calibrationSpan": [
+      8,
+      14
+    ],
+    "offset": 2,
+    "litInterval": {
+      "reading": [
+        14,
+        16
+      ],
+      "actual": [
+        12,
+        14
+      ],
+      "catalog": [
+        14,
+        16
+      ],
+      "unit": "mA",
+      "note": "读数区间上下界含仪器偏差；actual=reading-offset"
+    }
+  },
+  "evidence": {
+    "uids": [
+      "meter:boot1:seq1",
+      "meter:boot1:seq2"
+    ],
+    "keys": [
+      "curve-s",
+      "run"
+    ],
+    "commandIds": [
+      "arr-cal-wire21"
+    ]
+  },
+  "uses": [
+    {
+      "kind": "repair-scope-extension",
+      "tag": "S",
+      "mode": "combo",
+      "target": "维修组订单 repair（S 偏好 combo，接受 light）的组合档扩展",
+      "usableNow": true
+    }
+  ],
+  "restrictions": [
+    "该档限额证明依赖 shared-Z 共同零点：读数区间 [14,16] 扣除 offset=2 后实际上界 14mA 对限额 14mA",
+    "公共参考仅在实体/档位/采样时段/接线版本四项匹配时可扣除；参考线脱开或换线无采用回证后，不能对当前接线重复此扣除",
+    "校正后上界恰好等于限额 14mA（限额含上边界，判定合格但无裕量）"
+  ],
+  "installationLink": {
+    "device": "mounting",
+    "uid": "mounting:boot1:seq3",
+    "boot": 1,
+    "seq": 3,
+    "key": "actual-s",
+    "minute": 22,
+    "kind": "fixtureAttached",
+    "payload": {
+      "tag": "S",
+      "mode": "combo",
+      "proof": "install-S22",
+      "command": "arr-attach-S"
+    },
+    "commandId": "arr-attach-S",
+    "installProof": "install-S22",
+    "note": "领取方持签单实装，安装台回传真实装入证明"
+  },
+  "updatedAt": "2026-12-02T17:07:39.974Z",
+  "exportedAt": "2026-12-02T17:07:40.156Z"
+}

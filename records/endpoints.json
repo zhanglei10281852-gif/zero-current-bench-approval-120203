@@ -1,0 +1,14 @@
+{
+  "startedAt": "2026-12-02T17:07:39.591Z",
+  "meter": {
+    "url": "http://127.0.0.1:40087",
+    "source": "meter",
+    "stateFile": "/workspace/records/sim-state/meter-state.json"
+  },
+  "mounting": {
+    "url": "http://127.0.0.1:45629",
+    "source": "mounting",
+    "stateFile": "/workspace/records/sim-state/mounting-state.json"
+  },
+  "keepRunning": false
+}

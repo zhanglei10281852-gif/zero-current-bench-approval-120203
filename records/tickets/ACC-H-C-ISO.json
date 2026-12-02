@@ -1,0 +1,111 @@
+{
+  "issuedAt": "2026-12-02T17:07:39.966Z",
+  "ticket": "ACC-H-C-ISO",
+  "tag": "H",
+  "mode": "combo",
+  "status": "issued",
+  "passed": true,
+  "basis": "absolute",
+  "proofDependency": "none",
+  "source": "workflow-sign:absoluteMeasured",
+  "issuedAtSimMinute": 18,
+  "evaluation": {
+    "kind": "absolute",
+    "value": 13,
+    "basis": "absolute",
+    "actualInterval": [
+      13,
+      13
+    ],
+    "limit": 14,
+    "upper": 13,
+    "margin": 1,
+    "passed": true,
+    "boundary": "inside",
+    "proofDependency": "none"
+  },
+  "bindings": {
+    "meterId": "M",
+    "meter": {
+      "id": "M",
+      "supported": [
+        "shared-Z",
+        "isolated"
+      ],
+      "offsetRange": [
+        1,
+        4
+      ]
+    },
+    "meterAdoption": {
+      "seq": 3,
+      "meter": "M",
+      "wire": "wire-21",
+      "reference": "shared-Z"
+    },
+    "deviceGeneration": {
+      "source": "meter",
+      "boot": 1,
+      "seq": 3,
+      "key": "iso-h"
+    },
+    "referenceUsed": "isolated",
+    "wireRevision": "isolated",
+    "litInterval": {
+      "reading": [
+        13,
+        13
+      ],
+      "actual": [
+        13,
+        13
+      ],
+      "unit": "mA",
+      "note": "脱离公共参考的绝对实到量"
+    }
+  },
+  "evidence": {
+    "uids": [
+      "meter:boot1:seq3"
+    ],
+    "keys": [
+      "iso-h"
+    ],
+    "commandIds": [
+      "arr-iso-H"
+    ]
+  },
+  "matchChecks": null,
+  "sharedAnchorId": null,
+  "uses": [
+    {
+      "kind": "new-cabinet-acceptance",
+      "tag": "H",
+      "mode": "combo",
+      "target": "新展柜订单 installation（H，截止 minute 24）",
+      "usableNow": true
+    }
+  ],
+  "restrictions": [
+    "绝对量证据只对本记录真正跑过的标签与档位成立；不得外推到其它标签/档位"
+  ],
+  "installationLink": {
+    "device": "mounting",
+    "uid": "mounting:boot1:seq2",
+    "boot": 1,
+    "seq": 2,
+    "key": "run",
+    "minute": 20,
+    "kind": "configurationAdopted",
+    "payload": {
+      "tag": "H",
+      "wire": "wire-21",
+      "mode": "combo",
+      "command": "arr-adopt-H"
+    },
+    "commandId": "arr-adopt-H",
+    "note": "安装台按签单采用该标签/档位配置；安装侧记录的接线戳为 payload.wire"
+  },
+  "updatedAt": "2026-12-02T17:07:39.974Z",
+  "exportedAt": "2026-12-02T17:07:40.153Z"
+}

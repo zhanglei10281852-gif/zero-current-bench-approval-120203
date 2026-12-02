@@ -1,0 +1,44 @@
+{
+  "requestId": "arr-cal-wire21",
+  "device": "meter",
+  "liveDevice": {
+    "source": "meter",
+    "role": "参考线仪表与短时试测台",
+    "boot": 1,
+    "wire": "object",
+    "url": "http://127.0.0.1:33903"
+  },
+  "commandRecord": {
+    "id": "arr-cal-wire21",
+    "verb": "calibrate",
+    "subject": "wire-21",
+    "phase": "observed",
+    "receipt": "run"
+  },
+  "reached": "observed-physical-action",
+  "physicalAction": {
+    "uid": "meter:boot1:seq2",
+    "boot": 1,
+    "seq": 2,
+    "key": "run",
+    "minute": 14,
+    "kind": "referenceMeasured",
+    "payload": {
+      "offset": 2,
+      "wire": "wire-21",
+      "span": [
+        8,
+        14
+      ],
+      "command": "arr-cal-wire21"
+    }
+  },
+  "localArrangement": {
+    "id": "arr-cal-wire21",
+    "phase": "observed",
+    "receipt": "run",
+    "purpose": "公共基准校准：转接线补一条覆盖整批的公共基准，占第一时段 [8,14)"
+  },
+  "interpretation": "请求已被接受且面板回证 run 已到达：物理动作是 referenceMeasured（minute 14，seq 2），可据此继续签收/核对",
+  "reconnectNote": "命令记录与回证绑定在设备状态文件中持久化；进程结束/重启后仍可查询。事件日志按 boot 代次重写，旧代物理行以工作台此前摄取的台账证据为准。"
+}

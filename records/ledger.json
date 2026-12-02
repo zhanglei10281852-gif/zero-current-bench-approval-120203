@@ -1,0 +1,1106 @@
+{
+  "version": 1,
+  "createdAt": "2026-12-02T17:07:39.599Z",
+  "updatedAt": "2026-12-02T17:07:40.124Z",
+  "inputsDir": null,
+  "caseLabel": "inputs/case.json",
+  "devices": {
+    "meter": {
+      "key": "meter",
+      "source": "meter",
+      "url": "http://127.0.0.1:36821",
+      "wire": "object",
+      "boot": 1,
+      "knownBoot": 1,
+      "ingestedUids": [
+        "meter:boot1:seq1",
+        "meter:boot1:seq2",
+        "meter:boot1:seq3",
+        "meter:boot1:seq4"
+      ],
+      "role": "参考线仪表与短时试测台",
+      "tail": 4
+    },
+    "mounting": {
+      "key": "mounting",
+      "source": "mounting",
+      "url": "http://127.0.0.1:45629",
+      "wire": "lines",
+      "boot": 1,
+      "knownBoot": 1,
+      "ingestedUids": [
+        "mounting:boot1:seq1",
+        "mounting:boot1:seq2",
+        "mounting:boot1:seq3"
+      ],
+      "role": "展柜和安装领用点",
+      "tail": 3
+    }
+  },
+  "arrangements": [
+    {
+      "createdAt": "2026-12-02T17:07:39.683Z",
+      "updatedAt": "2026-12-02T17:07:39.994Z",
+      "id": "arr-cal-wire21",
+      "device": "meter",
+      "commandId": "arr-cal-wire21",
+      "verb": "calibrate",
+      "subject": "wire-21",
+      "purpose": "公共基准校准：转接线补一条覆盖整批的公共基准，占第一时段 [8,14)",
+      "plannedMinute": 14,
+      "plannedWindow": [
+        8,
+        14
+      ],
+      "requestStatus": 202,
+      "phase": "observed",
+      "receipt": "run",
+      "signature": "0b8a6fed185285ce3a0ec1c0a90a8a24e7b6cf333e36c1293e216ba46ff6ea11",
+      "retry": false
+    },
+    {
+      "createdAt": "2026-12-02T17:07:39.699Z",
+      "updatedAt": "2026-12-02T17:07:39.994Z",
+      "id": "arr-iso-H",
+      "device": "meter",
+      "commandId": "arr-iso-H",
+      "verb": "test-isolated",
+      "subject": "H",
+      "purpose": "新展柜 H 脱离公共参考的实到状态试测，占第二时段 [14,20)，一次记录两档",
+      "plannedMinute": 18,
+      "plannedWindow": [
+        14,
+        20
+      ],
+      "requestStatus": 202,
+      "phase": "observed",
+      "receipt": "iso-h",
+      "signature": "68ed33a5ed8f5ea827006a09564499c3b87e814dd06f7cccf0326b89ad646bd6",
+      "retry": false
+    },
+    {
+      "createdAt": "2026-12-02T17:07:39.717Z",
+      "updatedAt": "2026-12-02T17:07:39.956Z",
+      "id": "arr-adopt-H",
+      "device": "mounting",
+      "commandId": "arr-adopt-H",
+      "verb": "adopt",
+      "subject": "H",
+      "purpose": "安装台/领取方采用新展柜 H 配置（installerAtDesk minute20）",
+      "plannedMinute": 20,
+      "plannedWindow": null,
+      "requestStatus": 202,
+      "phase": "observed",
+      "receipt": "run",
+      "signature": "d58b4128418e050d39b5a92475fb881a7ddeca0b2a5a76241615f5d0ed1169ed",
+      "retry": false
+    },
+    {
+      "createdAt": "2026-12-02T17:07:39.734Z",
+      "updatedAt": "2026-12-02T17:07:39.956Z",
+      "id": "arr-attach-S",
+      "device": "mounting",
+      "commandId": "arr-attach-S",
+      "verb": "attach",
+      "subject": "S",
+      "purpose": "维修组 S 组合档实装请求（requestInstall minute22）",
+      "plannedMinute": 22,
+      "plannedWindow": null,
+      "requestStatus": 202,
+      "phase": "observed",
+      "receipt": "actual-s",
+      "signature": "83f35d52fcc3228d4760f2c39d9b9629d5d359131270a733e829ac707594c0c9",
+      "retry": false
+    },
+    {
+      "createdAt": "2026-12-02T17:07:40.032Z",
+      "updatedAt": "2026-12-02T17:07:40.032Z",
+      "id": "arr-retest-wire22",
+      "device": "meter",
+      "commandId": "arr-retest-wire22",
+      "verb": "calibrate",
+      "subject": "wire-22",
+      "purpose": "参考线脱开后拟在 wire-22 上重新公共校准的复测安排（尚无面板回证）",
+      "plannedMinute": 26,
+      "plannedWindow": null,
+      "requestStatus": 202,
+      "phase": "accepted",
+      "receipt": null,
+      "signature": "f4c1f731f77edc4d0883ee6671702928a0dafa7ceb525db075702a36ce09a09f",
+      "retry": false
+    }
+  ],
+  "observations": [
+    {
+      "ingestedAt": "2026-12-02T17:07:39.756Z",
+      "uid": "meter:boot1:seq1",
+      "device": "meter",
+      "source": "meter",
+      "boot": 1,
+      "seq": 1,
+      "key": "curve-s",
+      "minute": 7,
+      "kind": "curve",
+      "payload": {
+        "tag": "S",
+        "wire": "wire-21",
+        "mode": "combo",
+        "values": [
+          14,
+          16
+        ],
+        "reference": "shared-Z"
+      },
+      "wireFormat": "object"
+    },
+    {
+      "ingestedAt": "2026-12-02T17:07:39.874Z",
+      "uid": "meter:boot1:seq2",
+      "device": "meter",
+      "source": "meter",
+      "boot": 1,
+      "seq": 2,
+      "key": "run",
+      "minute": 14,
+      "kind": "referenceMeasured",
+      "payload": {
+        "offset": 2,
+        "wire": "wire-21",
+        "span": [
+          8,
+          14
+        ],
+        "command": "arr-cal-wire21"
+      },
+      "wireFormat": "object"
+    },
+    {
+      "ingestedAt": "2026-12-02T17:07:39.906Z",
+      "uid": "meter:boot1:seq3",
+      "device": "meter",
+      "source": "meter",
+      "boot": 1,
+      "seq": 3,
+      "key": "iso-h",
+      "minute": 18,
+      "kind": "absoluteMeasured",
+      "payload": {
+        "tag": "H",
+        "modes": {
+          "light": 8,
+          "combo": 13
+        },
+        "wire": "isolated",
+        "command": "arr-iso-H"
+      },
+      "wireFormat": "object"
+    },
+    {
+      "ingestedAt": "2026-12-02T17:07:39.955Z",
+      "uid": "mounting:boot1:seq1",
+      "device": "mounting",
+      "source": "mounting",
+      "boot": 1,
+      "seq": 1,
+      "key": "prior",
+      "minute": 2,
+      "kind": "historicInstall",
+      "payload": {
+        "ticket": "old-S",
+        "tag": "S",
+        "mode": "light"
+      },
+      "wireFormat": "lines"
+    },
+    {
+      "ingestedAt": "2026-12-02T17:07:39.955Z",
+      "uid": "mounting:boot1:seq2",
+      "device": "mounting",
+      "source": "mounting",
+      "boot": 1,
+      "seq": 2,
+      "key": "run",
+      "minute": 20,
+      "kind": "configurationAdopted",
+      "payload": {
+        "tag": "H",
+        "wire": "wire-21",
+        "mode": "combo",
+        "command": "arr-adopt-H"
+      },
+      "wireFormat": "lines"
+    },
+    {
+      "ingestedAt": "2026-12-02T17:07:39.955Z",
+      "uid": "mounting:boot1:seq3",
+      "device": "mounting",
+      "source": "mounting",
+      "boot": 1,
+      "seq": 3,
+      "key": "actual-s",
+      "minute": 22,
+      "kind": "fixtureAttached",
+      "payload": {
+        "tag": "S",
+        "mode": "combo",
+        "proof": "install-S22",
+        "command": "arr-attach-S"
+      },
+      "wireFormat": "lines"
+    },
+    {
+      "ingestedAt": "2026-12-02T17:07:39.993Z",
+      "uid": "meter:boot1:seq4",
+      "device": "meter",
+      "source": "meter",
+      "boot": 1,
+      "seq": 4,
+      "key": "wire-off",
+      "minute": 25,
+      "kind": "referenceDisconnected",
+      "payload": {
+        "previous": "wire-21",
+        "current": "wire-22"
+      },
+      "wireFormat": "object"
+    }
+  ],
+  "legacyFacts": [
+    {
+      "uid": "case-history:1",
+      "source": "inputs/case.json#history",
+      "seq": 1,
+      "kind": "accepted-ticket",
+      "ticket": "old-L",
+      "tag": "L",
+      "mode": "light",
+      "status": "accepted"
+    },
+    {
+      "uid": "case-history:2",
+      "source": "inputs/case.json#history",
+      "seq": 2,
+      "kind": "accepted-ticket",
+      "ticket": "old-S",
+      "tag": "S",
+      "mode": "light",
+      "status": "accepted"
+    },
+    {
+      "uid": "case-history:3",
+      "source": "inputs/case.json#history",
+      "seq": 3,
+      "kind": "meter-adoption",
+      "meter": "M",
+      "wire": "wire-21",
+      "reference": "shared-Z"
+    },
+    {
+      "uid": "consumer:prior",
+      "source": "inputs/consumer.json",
+      "kind": "consumer-prior-sample",
+      "ticket": "old-S",
+      "tag": "S",
+      "mode": "light",
+      "wireRevision": "wire-21"
+    }
+  ],
+  "tickets": [
+    {
+      "issuedAt": "2026-12-02T17:07:39.608Z",
+      "ticket": "old-L",
+      "tag": "L",
+      "mode": "light",
+      "status": "legacy-preserved",
+      "legacy": true,
+      "basis": "legacy",
+      "passed": true,
+      "proofDependency": "legacy-issuance",
+      "source": "case.history",
+      "issuedAtSimSeq": 1,
+      "bindings": {
+        "meterId": "M",
+        "meterAdoption": {
+          "seq": 3,
+          "meter": "M",
+          "wire": "wire-21",
+          "reference": "shared-Z"
+        },
+        "referenceUsed": "shared-Z",
+        "wireRevision": "wire-21",
+        "wireRevisionSource": "同一上午 shared-Z 批次采用版本（case.history#adopted）",
+        "litInterval": {
+          "reading": [
+            8,
+            9
+          ],
+          "actual": null,
+          "note": "上午交付曲线区间"
+        }
+      },
+      "evaluation": {
+        "basis": "legacy-issued",
+        "note": "上午已验收并在 case.history 留 accepted 事实；原签发事实保留"
+      },
+      "evidence": {
+        "uids": [
+          "case-history:1"
+        ],
+        "keys": [],
+        "commandIds": []
+      },
+      "uses": [
+        {
+          "kind": "batch-light-replacement",
+          "tag": "L",
+          "mode": "light",
+          "target": "上午低档批次 L",
+          "usableNow": true
+        }
+      ],
+      "restrictions": [
+        "旧编号 old-L 的合格范围冻结为 L/light；按发出时参考回查，不用事后曲线覆盖",
+        "其零点背景为 shared-Z/wire-21；参考线脱开后不得在新接线版本下复用同一扣除背景做新签"
+      ]
+    },
+    {
+      "issuedAt": "2026-12-02T17:07:39.608Z",
+      "ticket": "old-S",
+      "tag": "S",
+      "mode": "light",
+      "status": "legacy-preserved",
+      "legacy": true,
+      "basis": "legacy",
+      "passed": true,
+      "proofDependency": "legacy-issuance",
+      "source": "case.history",
+      "issuedAtSimSeq": 2,
+      "bindings": {
+        "meterId": "M",
+        "meterAdoption": {
+          "seq": 3,
+          "meter": "M",
+          "wire": "wire-21",
+          "reference": "shared-Z"
+        },
+        "referenceUsed": "shared-Z",
+        "wireRevision": "wire-21",
+        "wireRevisionSource": "inputs/consumer.json#prior",
+        "litInterval": {
+          "reading": [
+            8,
+            9
+          ],
+          "actual": null,
+          "note": "上午交付曲线区间"
+        }
+      },
+      "evaluation": {
+        "basis": "legacy-issued",
+        "note": "上午已验收并在 case.history 留 accepted 事实；原签发事实保留"
+      },
+      "evidence": {
+        "uids": [
+          "case-history:2"
+        ],
+        "keys": [],
+        "commandIds": []
+      },
+      "uses": [
+        {
+          "kind": "batch-light-replacement",
+          "tag": "S",
+          "mode": "light",
+          "target": "上午低档批次 S",
+          "usableNow": true
+        }
+      ],
+      "restrictions": [
+        "旧编号 old-S 的合格范围冻结为 S/light；按发出时参考回查，不用事后曲线覆盖",
+        "其零点背景为 shared-Z/wire-21；参考线脱开后不得在新接线版本下复用同一扣除背景做新签"
+      ],
+      "consumerReadback": {
+        "fields": [
+          "ticket",
+          "tag",
+          "mode",
+          "wireRevision"
+        ]
+      },
+      "updatedAt": "2026-12-02T17:07:39.974Z",
+      "mountingReadback": {
+        "kind": "historicInstall",
+        "uid": "mounting:boot1:seq1",
+        "boot": 1,
+        "seq": 1,
+        "key": "prior",
+        "minute": 2,
+        "payload": {
+          "ticket": "old-S",
+          "tag": "S",
+          "mode": "light"
+        }
+      }
+    },
+    {
+      "issuedAt": "2026-12-02T17:07:39.966Z",
+      "ticket": "ACC-H-L-ISO",
+      "tag": "H",
+      "mode": "light",
+      "status": "issued",
+      "passed": true,
+      "basis": "absolute",
+      "proofDependency": "none",
+      "source": "workflow-sign:absoluteMeasured",
+      "issuedAtSimMinute": 18,
+      "evaluation": {
+        "kind": "absolute",
+        "value": 8,
+        "basis": "absolute",
+        "actualInterval": [
+          8,
+          8
+        ],
+        "limit": 9,
+        "upper": 8,
+        "margin": 1,
+        "passed": true,
+        "boundary": "inside",
+        "proofDependency": "none"
+      },
+      "bindings": {
+        "meterId": "M",
+        "meter": {
+          "id": "M",
+          "supported": [
+            "shared-Z",
+            "isolated"
+          ],
+          "offsetRange": [
+            1,
+            4
+          ]
+        },
+        "meterAdoption": {
+          "seq": 3,
+          "meter": "M",
+          "wire": "wire-21",
+          "reference": "shared-Z"
+        },
+        "deviceGeneration": {
+          "source": "meter",
+          "boot": 1,
+          "seq": 3,
+          "key": "iso-h"
+        },
+        "referenceUsed": "isolated",
+        "wireRevision": "isolated",
+        "litInterval": {
+          "reading": [
+            8,
+            8
+          ],
+          "actual": [
+            8,
+            8
+          ],
+          "unit": "mA",
+          "note": "脱离公共参考的绝对实到量"
+        }
+      },
+      "evidence": {
+        "uids": [
+          "meter:boot1:seq3"
+        ],
+        "keys": [
+          "iso-h"
+        ],
+        "commandIds": [
+          "arr-iso-H"
+        ]
+      },
+      "matchChecks": null,
+      "sharedAnchorId": null,
+      "uses": [
+        {
+          "kind": "new-cabinet-acceptance",
+          "tag": "H",
+          "mode": "light",
+          "target": "新展柜订单 installation（H，截止 minute 24）",
+          "usableNow": true
+        }
+      ],
+      "restrictions": [
+        "绝对量证据只对本记录真正跑过的标签与档位成立；不得外推到其它标签/档位"
+      ]
+    },
+    {
+      "issuedAt": "2026-12-02T17:07:39.966Z",
+      "ticket": "ACC-H-C-ISO",
+      "tag": "H",
+      "mode": "combo",
+      "status": "issued",
+      "passed": true,
+      "basis": "absolute",
+      "proofDependency": "none",
+      "source": "workflow-sign:absoluteMeasured",
+      "issuedAtSimMinute": 18,
+      "evaluation": {
+        "kind": "absolute",
+        "value": 13,
+        "basis": "absolute",
+        "actualInterval": [
+          13,
+          13
+        ],
+        "limit": 14,
+        "upper": 13,
+        "margin": 1,
+        "passed": true,
+        "boundary": "inside",
+        "proofDependency": "none"
+      },
+      "bindings": {
+        "meterId": "M",
+        "meter": {
+          "id": "M",
+          "supported": [
+            "shared-Z",
+            "isolated"
+          ],
+          "offsetRange": [
+            1,
+            4
+          ]
+        },
+        "meterAdoption": {
+          "seq": 3,
+          "meter": "M",
+          "wire": "wire-21",
+          "reference": "shared-Z"
+        },
+        "deviceGeneration": {
+          "source": "meter",
+          "boot": 1,
+          "seq": 3,
+          "key": "iso-h"
+        },
+        "referenceUsed": "isolated",
+        "wireRevision": "isolated",
+        "litInterval": {
+          "reading": [
+            13,
+            13
+          ],
+          "actual": [
+            13,
+            13
+          ],
+          "unit": "mA",
+          "note": "脱离公共参考的绝对实到量"
+        }
+      },
+      "evidence": {
+        "uids": [
+          "meter:boot1:seq3"
+        ],
+        "keys": [
+          "iso-h"
+        ],
+        "commandIds": [
+          "arr-iso-H"
+        ]
+      },
+      "matchChecks": null,
+      "sharedAnchorId": null,
+      "uses": [
+        {
+          "kind": "new-cabinet-acceptance",
+          "tag": "H",
+          "mode": "combo",
+          "target": "新展柜订单 installation（H，截止 minute 24）",
+          "usableNow": true
+        }
+      ],
+      "restrictions": [
+        "绝对量证据只对本记录真正跑过的标签与档位成立；不得外推到其它标签/档位"
+      ],
+      "installationLink": {
+        "device": "mounting",
+        "uid": "mounting:boot1:seq2",
+        "boot": 1,
+        "seq": 2,
+        "key": "run",
+        "minute": 20,
+        "kind": "configurationAdopted",
+        "payload": {
+          "tag": "H",
+          "wire": "wire-21",
+          "mode": "combo",
+          "command": "arr-adopt-H"
+        },
+        "commandId": "arr-adopt-H",
+        "note": "安装台按签单采用该标签/档位配置；安装侧记录的接线戳为 payload.wire"
+      },
+      "updatedAt": "2026-12-02T17:07:39.974Z"
+    },
+    {
+      "issuedAt": "2026-12-02T17:07:39.966Z",
+      "ticket": "ACC-S-C-SZ",
+      "tag": "S",
+      "mode": "combo",
+      "status": "issued",
+      "passed": true,
+      "basis": "shared-corrected",
+      "proofDependency": "shared-Z",
+      "source": "workflow-sign:curve+referenceMeasured",
+      "issuedAtSimMinute": 14,
+      "evaluation": {
+        "kind": "curve",
+        "readingInterval": [
+          14,
+          16
+        ],
+        "limit": 14,
+        "basis": "shared-corrected",
+        "offset": 2,
+        "offsetValid": true,
+        "actualInterval": [
+          12,
+          14
+        ],
+        "upper": 14,
+        "margin": 0,
+        "passed": true,
+        "boundary": "at-limit",
+        "proofDependency": "shared-Z"
+      },
+      "matchChecks": {
+        "reference": {
+          "ok": true,
+          "detail": "曲线参考=shared-Z，基准参考=shared-Z"
+        },
+        "wire": {
+          "ok": true,
+          "detail": "曲线接线=wire-21，基准接线=wire-21"
+        },
+        "entity": {
+          "ok": true,
+          "detail": "实体=S，基准覆盖=整批"
+        },
+        "mode": {
+          "ok": true,
+          "detail": "实际档位=combo，签发档位=combo"
+        },
+        "samplingWindow": {
+          "ok": true,
+          "detail": "留存公共曲线（业务时刻 7）与公共采样时段 [8,14) 同属 shared-Z/wire-21 背景，资料协议确认匹配"
+        }
+      },
+      "sharedAnchorId": "shared-Z:wire-21:run",
+      "bindings": {
+        "meterId": "M",
+        "meter": {
+          "id": "M",
+          "supported": [
+            "shared-Z",
+            "isolated"
+          ],
+          "offsetRange": [
+            1,
+            4
+          ]
+        },
+        "meterAdoption": {
+          "seq": 3,
+          "meter": "M",
+          "wire": "wire-21",
+          "reference": "shared-Z"
+        },
+        "deviceGeneration": {
+          "source": "meter",
+          "boot": 1,
+          "seq": 2,
+          "key": "run"
+        },
+        "referenceUsed": "shared-Z",
+        "wireRevision": "wire-21",
+        "calibrationSpan": [
+          8,
+          14
+        ],
+        "offset": 2,
+        "litInterval": {
+          "reading": [
+            14,
+            16
+          ],
+          "actual": [
+            12,
+            14
+          ],
+          "catalog": [
+            14,
+            16
+          ],
+          "unit": "mA",
+          "note": "读数区间上下界含仪器偏差；actual=reading-offset"
+        }
+      },
+      "evidence": {
+        "uids": [
+          "meter:boot1:seq1",
+          "meter:boot1:seq2"
+        ],
+        "keys": [
+          "curve-s",
+          "run"
+        ],
+        "commandIds": [
+          "arr-cal-wire21"
+        ]
+      },
+      "uses": [
+        {
+          "kind": "repair-scope-extension",
+          "tag": "S",
+          "mode": "combo",
+          "target": "维修组订单 repair（S 偏好 combo，接受 light）的组合档扩展",
+          "usableNow": true
+        }
+      ],
+      "restrictions": [
+        "该档限额证明依赖 shared-Z 共同零点：读数区间 [14,16] 扣除 offset=2 后实际上界 14mA 对限额 14mA",
+        "公共参考仅在实体/档位/采样时段/接线版本四项匹配时可扣除；参考线脱开或换线无采用回证后，不能对当前接线重复此扣除",
+        "校正后上界恰好等于限额 14mA（限额含上边界，判定合格但无裕量）"
+      ],
+      "installationLink": {
+        "device": "mounting",
+        "uid": "mounting:boot1:seq3",
+        "boot": 1,
+        "seq": 3,
+        "key": "actual-s",
+        "minute": 22,
+        "kind": "fixtureAttached",
+        "payload": {
+          "tag": "S",
+          "mode": "combo",
+          "proof": "install-S22",
+          "command": "arr-attach-S"
+        },
+        "commandId": "arr-attach-S",
+        "installProof": "install-S22",
+        "note": "领取方持签单实装，安装台回传真实装入证明"
+      },
+      "updatedAt": "2026-12-02T17:07:39.974Z"
+    }
+  ],
+  "wireState": {
+    "lastAdoptedReference": {
+      "meter": "M",
+      "wire": "wire-21",
+      "reference": "shared-Z",
+      "seq": 3
+    },
+    "currentWireRevision": "wire-22",
+    "previousWireRevision": "wire-21",
+    "disconnectObserved": true,
+    "disconnectAtMinute": 25,
+    "disconnectEvidenceUid": "meter:boot1:seq4",
+    "currentWireAdopted": false,
+    "sharedCoverage": "lost"
+  },
+  "checks": [
+    {
+      "at": "2026-12-02T17:07:40.124Z",
+      "name": "recover",
+      "scope": "arr-cal-wire21",
+      "result": {
+        "requestId": "arr-cal-wire21",
+        "device": "meter",
+        "liveDevice": {
+          "source": "meter",
+          "role": "参考线仪表与短时试测台",
+          "boot": 1,
+          "wire": "object",
+          "url": "http://127.0.0.1:36821"
+        },
+        "commandRecord": {
+          "id": "arr-cal-wire21",
+          "verb": "calibrate",
+          "subject": "wire-21",
+          "phase": "observed",
+          "receipt": "run"
+        },
+        "reached": "observed-physical-action",
+        "physicalAction": {
+          "uid": "meter:boot1:seq2",
+          "boot": 1,
+          "seq": 2,
+          "key": "run",
+          "minute": 14,
+          "kind": "referenceMeasured",
+          "payload": {
+            "offset": 2,
+            "wire": "wire-21",
+            "span": [
+              8,
+              14
+            ],
+            "command": "arr-cal-wire21"
+          }
+        },
+        "localArrangement": {
+          "id": "arr-cal-wire21",
+          "phase": "observed",
+          "receipt": "run",
+          "purpose": "公共基准校准：转接线补一条覆盖整批的公共基准，占第一时段 [8,14)"
+        },
+        "interpretation": "请求已被接受且面板回证 run 已到达：物理动作是 referenceMeasured（minute 14，seq 2），可据此继续签收/核对",
+        "reconnectNote": "命令记录与回证绑定在设备状态文件中持久化；进程结束/重启后仍可查询。事件日志按 boot 代次重写，旧代物理行以工作台此前摄取的台账证据为准。"
+      }
+    },
+    {
+      "at": "2026-12-02T17:07:39.916Z",
+      "name": "recover",
+      "scope": "arr-iso-H",
+      "result": {
+        "requestId": "arr-iso-H",
+        "device": "meter",
+        "liveDevice": {
+          "source": "meter",
+          "role": "参考线仪表与短时试测台",
+          "boot": 1,
+          "wire": "object",
+          "url": "http://127.0.0.1:33903"
+        },
+        "commandRecord": {
+          "id": "arr-iso-H",
+          "verb": "test-isolated",
+          "subject": "H",
+          "phase": "observed",
+          "receipt": "iso-h"
+        },
+        "reached": "observed-physical-action",
+        "physicalAction": {
+          "uid": "meter:boot1:seq3",
+          "boot": 1,
+          "seq": 3,
+          "key": "iso-h",
+          "minute": 18,
+          "kind": "absoluteMeasured",
+          "payload": {
+            "tag": "H",
+            "modes": {
+              "light": 8,
+              "combo": 13
+            },
+            "wire": "isolated",
+            "command": "arr-iso-H"
+          }
+        },
+        "localArrangement": {
+          "id": "arr-iso-H",
+          "phase": "observed",
+          "receipt": "iso-h",
+          "purpose": "新展柜 H 脱离公共参考的实到状态试测，占第二时段 [14,20)，一次记录两档"
+        },
+        "interpretation": "请求已被接受且面板回证 iso-h 已到达：物理动作是 absoluteMeasured（minute 18，seq 3），可据此继续签收/核对",
+        "reconnectNote": "命令记录与回证绑定在设备状态文件中持久化；进程结束/重启后仍可查询。事件日志按 boot 代次重写，旧代物理行以工作台此前摄取的台账证据为准。"
+      }
+    },
+    {
+      "at": "2026-12-02T17:07:40.015Z",
+      "name": "install-check",
+      "scope": "old-S",
+      "result": {
+        "ticket": "old-S",
+        "scope": {
+          "tag": "S",
+          "mode": "light",
+          "wireRevision": "wire-21"
+        },
+        "onMountingBench": true,
+        "mountingRecord": {
+          "uid": "mounting:boot1:seq1",
+          "seq": 1,
+          "key": "prior",
+          "minute": 2,
+          "kind": "historicInstall",
+          "payload": {
+            "ticket": "old-S",
+            "tag": "S",
+            "mode": "light"
+          }
+        },
+        "sameNumberOnBench": true,
+        "wireAtIssuance": "wire-21",
+        "currentWire": "wire-22",
+        "referenceCompatibilityNow": {
+          "compatible": false,
+          "reason": "签单使用的公共基准接线 wire-21 已在 minute 25 被脱开（当前 wire-22），且 wire-22 尚无采用/校准回证；历史签单仍按发出时参考回查，但不能据此对当前接线做新的扣除"
+        },
+        "attachableNow": true,
+        "allowedUses": [
+          {
+            "tag": "S",
+            "mode": "light",
+            "action": "attach-replacement"
+          }
+        ],
+        "restrictions": [
+          "旧编号 old-S 仅证明发出时的档位 light（S）；不得用事后曲线覆盖或扩展到其它档位",
+          "发出时公共参考接线 wire-21 已脱开为 wire-22；本凭条是历史签发事实，可按发出时参考回查，但当前接线不能复用同一份零点背景做新扣除"
+        ],
+        "contract": "旧编号按发出时的参考回查。安装端需明确知道旧编号当前可用于何种接线和档位，不使用事后曲线覆盖旧签收。",
+        "verdict": "可凭 old-S 在当前安装台为 S 接入 light 低档替换件（历史签发事实保留；仅限该档位与标签）",
+        "liveDevice": {
+          "source": "mounting",
+          "role": "展柜和安装领用点",
+          "boot": 1,
+          "wire": "lines",
+          "url": "http://127.0.0.1:45629"
+        },
+        "mountingCommands": [
+          {
+            "id": "arr-adopt-H",
+            "verb": "adopt",
+            "subject": "H",
+            "phase": "observed",
+            "receipt": "run"
+          },
+          {
+            "id": "arr-attach-S",
+            "verb": "attach",
+            "subject": "S",
+            "phase": "observed",
+            "receipt": "actual-s"
+          }
+        ]
+      }
+    },
+    {
+      "at": "2026-12-02T17:07:40.109Z",
+      "name": "recover",
+      "scope": "arr-retest-wire22",
+      "result": {
+        "requestId": "arr-retest-wire22",
+        "device": "meter",
+        "liveDevice": {
+          "source": "meter",
+          "role": "参考线仪表与短时试测台",
+          "boot": 1,
+          "wire": "object",
+          "url": "http://127.0.0.1:36821"
+        },
+        "commandRecord": {
+          "id": "arr-retest-wire22",
+          "verb": "calibrate",
+          "subject": "wire-22",
+          "phase": "accepted",
+          "receipt": null
+        },
+        "reached": "accepted-only",
+        "physicalAction": null,
+        "localArrangement": {
+          "id": "arr-retest-wire22",
+          "phase": "accepted",
+          "receipt": null,
+          "purpose": "参考线脱开后拟在 wire-22 上重新公共校准的复测安排（尚无面板回证）"
+        },
+        "interpretation": "请求停在 accepted：设备已接受安排，但对应的现场报告/物理动作尚未上报（可能断线发生在回证前）。请求号幂等，重连后可原样重试或等待面板回证，无需新建请求",
+        "reconnectNote": "命令记录与回证绑定在设备状态文件中持久化；进程结束/重启后仍可查询。事件日志按 boot 代次重写，旧代物理行以工作台此前摄取的台账证据为准。"
+      }
+    }
+  ],
+  "consumer": {
+    "contract": "旧编号按发出时的参考回查。安装端需明确知道旧编号当前可用于何种接线和档位，不使用事后曲线覆盖旧签收。",
+    "readback": [
+      "ticket",
+      "tag",
+      "mode",
+      "wireRevision"
+    ],
+    "prior": {
+      "ticket": "old-S",
+      "tag": "S",
+      "mode": "light",
+      "wireRevision": "wire-21"
+    }
+  },
+  "caseControls": {
+    "sharedProof": {
+      "wire": "wire-21",
+      "offset": 2
+    },
+    "isolatedProof": {
+      "H": {
+        "light": 8,
+        "combo": 13
+      }
+    },
+    "outdatedAck": "wire-21",
+    "keptOldReceipt": "old-S"
+  },
+  "orders": {
+    "installation": {
+      "tag": "H",
+      "need": [
+        "light",
+        "combo"
+      ],
+      "deadline": 24
+    },
+    "repair": {
+      "tag": "S",
+      "prefers": "combo",
+      "accepts": "light"
+    }
+  },
+  "limits": {
+    "light": 9,
+    "combo": 14
+  },
+  "curveCatalog": {
+    "L": {
+      "light": [
+        8,
+        9
+      ],
+      "combo": [
+        12,
+        15
+      ]
+    },
+    "H": {
+      "light": [
+        9,
+        10
+      ],
+      "combo": [
+        13,
+        16
+      ]
+    },
+    "S": {
+      "light": [
+        8,
+        9
+      ],
+      "combo": [
+        14,
+        16
+      ]
+    }
+  },
+  "slots": [
+    [
+      8,
+      14
+    ],
+    [
+      14,
+      20
+    ]
+  ]
+}

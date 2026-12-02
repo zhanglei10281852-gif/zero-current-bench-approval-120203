@@ -1,0 +1,28 @@
+{
+  "requestId": "arr-cal-wire21",
+  "device": "meter",
+  "liveDevice": {
+    "source": "meter",
+    "role": "参考线仪表与短时试测台",
+    "boot": 1,
+    "wire": "object",
+    "url": "http://127.0.0.1:33903"
+  },
+  "commandRecord": {
+    "id": "arr-cal-wire21",
+    "verb": "calibrate",
+    "subject": "wire-21",
+    "phase": "accepted",
+    "receipt": null
+  },
+  "reached": "accepted-only",
+  "physicalAction": null,
+  "localArrangement": {
+    "id": "arr-cal-wire21",
+    "phase": "accepted",
+    "receipt": null,
+    "purpose": "公共基准校准：转接线补一条覆盖整批的公共基准，占第一时段 [8,14)"
+  },
+  "interpretation": "请求停在 accepted：设备已接受安排，但对应的现场报告/物理动作尚未上报（可能断线发生在回证前）。请求号幂等，重连后可原样重试或等待面板回证，无需新建请求",
+  "reconnectNote": "命令记录与回证绑定在设备状态文件中持久化；进程结束/重启后仍可查询。事件日志按 boot 代次重写，旧代物理行以工作台此前摄取的台账证据为准。"
+}

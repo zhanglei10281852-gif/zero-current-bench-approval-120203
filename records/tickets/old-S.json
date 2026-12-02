@@ -1,0 +1,80 @@
+{
+  "issuedAt": "2026-12-02T17:07:39.608Z",
+  "ticket": "old-S",
+  "tag": "S",
+  "mode": "light",
+  "status": "legacy-preserved",
+  "legacy": true,
+  "basis": "legacy",
+  "passed": true,
+  "proofDependency": "legacy-issuance",
+  "source": "case.history",
+  "issuedAtSimSeq": 2,
+  "bindings": {
+    "meterId": "M",
+    "meterAdoption": {
+      "seq": 3,
+      "meter": "M",
+      "wire": "wire-21",
+      "reference": "shared-Z"
+    },
+    "referenceUsed": "shared-Z",
+    "wireRevision": "wire-21",
+    "wireRevisionSource": "inputs/consumer.json#prior",
+    "litInterval": {
+      "reading": [
+        8,
+        9
+      ],
+      "actual": null,
+      "note": "上午交付曲线区间"
+    }
+  },
+  "evaluation": {
+    "basis": "legacy-issued",
+    "note": "上午已验收并在 case.history 留 accepted 事实；原签发事实保留"
+  },
+  "evidence": {
+    "uids": [
+      "case-history:2"
+    ],
+    "keys": [],
+    "commandIds": []
+  },
+  "uses": [
+    {
+      "kind": "batch-light-replacement",
+      "tag": "S",
+      "mode": "light",
+      "target": "上午低档批次 S",
+      "usableNow": true
+    }
+  ],
+  "restrictions": [
+    "旧编号 old-S 的合格范围冻结为 S/light；按发出时参考回查，不用事后曲线覆盖",
+    "其零点背景为 shared-Z/wire-21；参考线脱开后不得在新接线版本下复用同一扣除背景做新签"
+  ],
+  "consumerReadback": {
+    "fields": [
+      "ticket",
+      "tag",
+      "mode",
+      "wireRevision"
+    ]
+  },
+  "updatedAt": "2026-12-02T17:07:39.974Z",
+  "mountingReadback": {
+    "kind": "historicInstall",
+    "uid": "mounting:boot1:seq1",
+    "boot": 1,
+    "seq": 1,
+    "key": "prior",
+    "minute": 2,
+    "payload": {
+      "ticket": "old-S",
+      "tag": "S",
+      "mode": "light"
+    }
+  },
+  "exportedAt": "2026-12-02T17:07:40.146Z"
+}

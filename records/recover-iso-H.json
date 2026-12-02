@@ -1,0 +1,44 @@
+{
+  "requestId": "arr-iso-H",
+  "device": "meter",
+  "liveDevice": {
+    "source": "meter",
+    "role": "参考线仪表与短时试测台",
+    "boot": 1,
+    "wire": "object",
+    "url": "http://127.0.0.1:33903"
+  },
+  "commandRecord": {
+    "id": "arr-iso-H",
+    "verb": "test-isolated",
+    "subject": "H",
+    "phase": "observed",
+    "receipt": "iso-h"
+  },
+  "reached": "observed-physical-action",
+  "physicalAction": {
+    "uid": "meter:boot1:seq3",
+    "boot": 1,
+    "seq": 3,
+    "key": "iso-h",
+    "minute": 18,
+    "kind": "absoluteMeasured",
+    "payload": {
+      "tag": "H",
+      "modes": {
+        "light": 8,
+        "combo": 13
+      },
+      "wire": "isolated",
+      "command": "arr-iso-H"
+    }
+  },
+  "localArrangement": {
+    "id": "arr-iso-H",
+    "phase": "observed",
+    "receipt": "iso-h",
+    "purpose": "新展柜 H 脱离公共参考的实到状态试测，占第二时段 [14,20)，一次记录两档"
+  },
+  "interpretation": "请求已被接受且面板回证 iso-h 已到达：物理动作是 absoluteMeasured（minute 18，seq 3），可据此继续签收/核对",
+  "reconnectNote": "命令记录与回证绑定在设备状态文件中持久化；进程结束/重启后仍可查询。事件日志按 boot 代次重写，旧代物理行以工作台此前摄取的台账证据为准。"
+}
